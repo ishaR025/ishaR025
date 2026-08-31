@@ -40,7 +40,6 @@ Split between Delhi and Bangalore.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=FFFFFF)](https://www.linkedin.com/in/isharoy/)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=FFFFFF)](https://x.com/isharoy007)
 [![Substack](https://img.shields.io/badge/Substack-000000?style=for-the-badge&logo=substack&logoColor=FFFFFF)](https://isharoy.substack.com)
-![Cuebo](https://img.shields.io/badge/cuebo.ai-000000?style=for-the-badge&logoColor=FFFFFF)
 
 </div>
 
