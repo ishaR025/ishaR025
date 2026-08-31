@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Isha Roy" width="100%" />
+<img src="./assets/banner2.jpeg" alt="Isha Roy" width="300" />
 
 </div>
 
