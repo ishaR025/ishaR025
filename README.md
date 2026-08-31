@@ -6,21 +6,21 @@
 
 ---
 
-### about
+### ᴀʙᴏᴜᴛ
 
 I run GTM and product at [Cuebo](https://cuebo.ai), an AI sales roleplay platform. Outbound, SEO/content infra, marketing automation, and enough Python + Git + Claude Code to build the tools instead of waiting on someone else to.
 
 Split between Delhi and Bangalore.
 
-### projects
+### ᴘʀᴏᴊᴇᴄᴛs
 
-| project | what it is |
+| ᴘʀᴏᴊᴇᴄᴛ | ᴡʜᴀᴛ ɪᴛ ɪs |
 |---|---|
 | [`swiggy-order-agent`](https://github.com/ishaR025/swiggy-order-agent) | an agent that orders food for real, wired into Swiggy's MCP servers instead of browser automation |
 | [`threadline`](https://github.com/ishaR025/threadline) | a B2B customer support platform — Next.js + Postgres, built to actually learn the stack |
 | [`batmansignal`](https://github.com/ishaR025/batmansignal) | a joke site where you can theoretically book Batman to run your errands |
 
-### stack
+### sᴛᴀᴄᴋ
 
 <div align="center">
 
@@ -33,7 +33,7 @@ Split between Delhi and Bangalore.
 
 </div>
 
-### elsewhere
+### ᴇʟsᴇᴡʜᴇʀᴇ
 
 <div align="center">
 
@@ -47,7 +47,7 @@ Split between Delhi and Bangalore.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ishaR025&show_icons=true&theme=dark&title_color=FFFFFF&icon_color=FFFFFF&text_color=c9c9c9&bg_color=000000&border_color=FFFFFF&hide_border=false" alt="GitHub stats" height="165" />
+<img src="https://github-readme-stats-rickstaa.vercel.app/api?username=ishaR025&show_icons=true&theme=dark&title_color=FFFFFF&icon_color=FFFFFF&text_color=c9c9c9&bg_color=000000&border_color=FFFFFF&hide_border=false" alt="GitHub stats" height="165" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=ishaR025&theme=dark&background=000000&stroke=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&border=FFFFFF" alt="streak stats" height="165" />
 
