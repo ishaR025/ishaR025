@@ -1,0 +1,44 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.045 0"/>
+    </filter>
+    <radialGradient id="spotlight" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F5F0E6" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#F5F0E6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#F5F0E6" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame">
+      <rect width="1200" height="300"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="#050505"/>
+
+    <!-- searchlight beam -->
+    <polygon points="1010,340 860,-40 1160,-40" fill="url(#spotlight)" opacity="0.5"/>
+
+    <!-- spotlight glow -->
+    <circle cx="990" cy="120" r="150" fill="url(#spotlight)"/>
+
+    <!-- bat silhouette cast in the light -->
+    <g transform="translate(990,120) scale(2.5)" fill="#050505">
+      <ellipse cx="0" cy="2" rx="8" ry="13"/>
+      <polygon points="-9,-13 -4,-23 1,-12"/>
+      <polygon points="-1,-12 4,-23 9,-13"/>
+      <polygon points="7,-6 55,-20 100,-14 145,-2 170,10 140,14 150,28 118,22 122,38 90,26 95,44 60,28 40,20 14,12"/>
+      <polygon points="-7,-6 -55,-20 -100,-14 -145,-2 -170,10 -140,14 -150,28 -118,22 -122,38 -90,26 -95,44 -60,28 -40,20 -14,12"/>
+    </g>
+
+    <rect width="1200" height="300" filter="url(#grain)"/>
+
+    <rect x="80" y="68" width="2" height="164" fill="#F5F0E6" opacity="0.6"/>
+
+    <text x="112" y="150" font-family="Helvetica, Arial, sans-serif" font-size="64" font-weight="800" fill="#F5F0E6">ISHA</text>
+    <text x="112" y="213" font-family="Helvetica, Arial, sans-serif" font-size="64" font-weight="800" fill="none" stroke="#F5F0E6" stroke-width="1.4">ROY</text>
+
+    <text x="112" y="245" font-family="'Courier New', monospace" font-size="14" letter-spacing="3" fill="#9a9a9a">GTM / PRODUCT</text>
+  </g>
+</svg>
