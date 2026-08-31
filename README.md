@@ -47,7 +47,7 @@ sᴘʟɪᴛ ʙᴇᴛᴡᴇᴇɴ ᴅᴇʟʜɪ ᴀɴᴅ ʙᴀɴɢᴀʟᴏʀᴇ.
 
 <div align="center">
 
-<img src="https://github-readme-stats-rickstaa.vercel.app/api?username=ishaR025&show_icons=true&theme=dark&title_color=FFFFFF&icon_color=FFFFFF&text_color=c9c9c9&bg_color=000000&border_color=FFFFFF&hide_border=false" alt="GitHub stats" height="165" />
+<img src="https://github-readme-stats-seven-psi-89.vercel.app/api?username=ishaR025&show_icons=true&count_private=true&theme=dark&title_color=FFFFFF&icon_color=FFFFFF&text_color=c9c9c9&bg_color=000000&border_color=FFFFFF&hide_border=false" alt="GitHub stats" height="165" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=ishaR025&theme=dark&background=000000&stroke=FFFFFF&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&border=FFFFFF" alt="streak stats" height="165" />
 
