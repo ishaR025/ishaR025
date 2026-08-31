@@ -18,7 +18,7 @@ Split between Delhi and Bangalore.
 |---|---|
 | [`swiggy-order-agent`](https://github.com/ishaR025/swiggy-order-agent) | an agent that orders food for real, wired into Swiggy's MCP servers instead of browser automation |
 | [`threadline`](https://github.com/ishaR025/threadline) | a B2B customer support platform — Next.js + Postgres, built to actually learn the stack |
-| [`batsignal`](https://github.com/ishaR025/batsignal) | a joke site where you can theoretically book Batman to run your errands |
+| [`batmansignal`](https://github.com/ishaR025/batmansignal) | a joke site where you can theoretically book Batman to run your errands |
 
 ### stack
 
