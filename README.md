@@ -6,21 +6,21 @@
 
 ---
 
-### ᴀʙᴏᴜᴛ
+### about
 
-ɪ ʀᴜɴ ɢᴛᴍ ᴀɴᴅ ᴘʀᴏᴅᴜᴄᴛ ᴀᴛ [ᴄᴜᴇʙᴏ](https://cuebo.ai), ᴀɴ ᴀɪ sᴀʟᴇs ʀᴏʟᴇᴘʟᴀʏ ᴘʟᴀᴛꜰᴏʀᴍ. ᴏᴜᴛʙᴏᴜɴᴅ, sᴇᴏ/ᴄᴏɴᴛᴇɴᴛ ɪɴꜰʀᴀ, ᴍᴀʀᴋᴇᴛɪɴɢ ᴀᴜᴛᴏᴍᴀᴛɪᴏɴ, ᴀɴᴅ ᴇɴᴏᴜɢʜ ᴘʏᴛʜᴏɴ + ɢɪᴛ + ᴄʟᴀᴜᴅᴇ ᴄᴏᴅᴇ ᴛᴏ ʙᴜɪʟᴅ ᴛʜᴇ ᴛᴏᴏʟs ɪɴsᴛᴇᴀᴅ ᴏꜰ ᴡᴀɪᴛɪɴɢ ᴏɴ sᴏᴍᴇᴏɴᴇ ᴇʟsᴇ ᴛᴏ.
+I run GTM and product at [Cuebo](https://cuebo.ai), an AI sales roleplay platform. Outbound, SEO/content infra, marketing automation, and enough Python + Git + Claude Code to build the tools instead of waiting on someone else to.
 
-sᴘʟɪᴛ ʙᴇᴛᴡᴇᴇɴ ᴅᴇʟʜɪ ᴀɴᴅ ʙᴀɴɢᴀʟᴏʀᴇ.
+Split between Delhi and Bangalore.
 
-### ᴘʀᴏᴊᴇᴄᴛs
+### projects
 
-| ᴘʀᴏᴊᴇᴄᴛ | ᴡʜᴀᴛ ɪᴛ ɪs |
+| project | what it is |
 |---|---|
-| [`swiggy-order-agent`](https://github.com/ishaR025/swiggy-order-agent) | ᴀɴ ᴀɢᴇɴᴛ ᴛʜᴀᴛ ᴏʀᴅᴇʀs ꜰᴏᴏᴅ ꜰᴏʀ ʀᴇᴀʟ, ᴡɪʀᴇᴅ ɪɴᴛᴏ sᴡɪɢɢʏ's ᴍᴄᴘ sᴇʀᴠᴇʀs ɪɴsᴛᴇᴀᴅ ᴏꜰ ʙʀᴏᴡsᴇʀ ᴀᴜᴛᴏᴍᴀᴛɪᴏɴ |
-| [`threadline`](https://github.com/ishaR025/threadline) | ᴀ ʙ2ʙ ᴄᴜsᴛᴏᴍᴇʀ sᴜᴘᴘᴏʀᴛ ᴘʟᴀᴛꜰᴏʀᴍ — ɴᴇxᴛ.ᴊs + ᴘᴏsᴛɢʀᴇs, ʙᴜɪʟᴛ ᴛᴏ ᴀᴄᴛᴜᴀʟʟʏ ʟᴇᴀʀɴ ᴛʜᴇ sᴛᴀᴄᴋ |
-| [`batmansignal`](https://github.com/ishaR025/batmansignal) | ᴀ ᴊᴏᴋᴇ sɪᴛᴇ ᴡʜᴇʀᴇ ʏᴏᴜ ᴄᴀɴ ᴛʜᴇᴏʀᴇᴛɪᴄᴀʟʟʏ ʙᴏᴏᴋ ʙᴀᴛᴍᴀɴ ᴛᴏ ʀᴜɴ ʏᴏᴜʀ ᴇʀʀᴀɴᴅs |
+| [`swiggy-order-agent`](https://github.com/ishaR025/swiggy-order-agent) | an agent that orders food for real, wired into Swiggy's MCP servers instead of browser automation |
+| [`threadline`](https://github.com/ishaR025/threadline) | a B2B customer support platform — Next.js + Postgres, built to actually learn the stack |
+| [`batmansignal`](https://github.com/ishaR025/batmansignal) | a joke site where you can theoretically book Batman to run your errands |
 
-### sᴛᴀᴄᴋ
+### stack
 
 <div align="center">
 
@@ -33,7 +33,7 @@ sᴘʟɪᴛ ʙᴇᴛᴡᴇᴇɴ ᴅᴇʟʜɪ ᴀɴᴅ ʙᴀɴɢᴀʟᴏʀᴇ.
 
 </div>
 
-### ᴇʟsᴇᴡʜᴇʀᴇ
+### elsewhere
 
 <div align="center">
 
