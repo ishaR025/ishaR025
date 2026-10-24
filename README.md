@@ -8,7 +8,7 @@
 
 ### about
 
-I run GTM and product at [Cuebo](https://cuebo.ai), an AI sales roleplay platform. Outbound, SEO/content infra, marketing automation, and enough Python + Git + Claude Code to build the tools instead of waiting on someone else to.
+I run GTM and product at [Amplify](www.amplify.xyz), a healthcare platform built on iFax that puts fax, secure messaging, AI document processing, and e-signatures in one place. Basically, it lets clinics and healthcare teams take in faxes, forms, and emails, pull the data out automatically, and move the work along without manual back-and-forth.
 
 Split between Delhi and Bangalore.
 
